@@ -1,0 +1,15 @@
+[project]
+name = "live-interviewer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "google-cloud-speech>=2.36.1",
+    "google-cloud-texttospeech>=2.34.0",
+    "langchain-google-genai>=4.2.1",
+    "langchain-openai>=1.1.10",
+    "langgraph>=1.0.9",
+    "streamlit>=1.54.0",
+]
